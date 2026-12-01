@@ -1,4 +1,3 @@
-"use strict";
 //boolean data type
 let isActive = true;
 let hasPermission = false;
@@ -20,3 +19,4 @@ const obj = {
     [uniqueKey]: 'This is a unique property'
 };
 console.log(obj[uniqueKey]);
+export {};

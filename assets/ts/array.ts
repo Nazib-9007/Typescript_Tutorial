@@ -43,3 +43,12 @@ let person1: User1 = {
     isActive: false
 }
 console.log(person1);
+
+let user1: string [] = ["Alice", "Bob", "John Doe"]
+console.log(user1);
+
+let marks: Array<number> = [90, 87, 88, 95]
+console.log(marks);
+
+let books: ReadonlyArray<string> = ["Php", "JavaScript", "Typescript", "React Js"];
+console.log(books);
